@@ -11,6 +11,7 @@ This program simulates the behavior of a single cell organism.
 <img src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/Dark_Green_Greebly.png" data-canonical-src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/Dark_Green_Greebly.png" width="100" height="100" />
 <br>
 * Dark_Greens are the non-reproducing versions of Greens, when two Greens collide they make a new Green and mature to Dark_Green.
+<br>
 * Both version of photoplancton greeblies can bud more of themselves from light exposure. If they are not kept in check, the simulation will hit bio-critical mass. 
 <br>
 <img src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/Brown_Greebly.png" data-canonical-src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/Brown_Greebly.png" width="100" height="100" />
@@ -24,6 +25,7 @@ This program simulates the behavior of a single cell organism.
 <img src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/RED_Greebly.png" data-canonical-src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/RED_Greebly.png" width="100" height="100" />
 <br>
 * Reds are the tertiary consumers of the ecosystem. They eat yellows and die of starvation.
+<br>
 <br>
 The variables to adjust are the number of organisms, the speed of the organisms, and the light intensity, and starvation counter. The organisms are randomly placed on the screen and move randomly. The organisms are drawn on the screen and the number of organisms of each type is displayed. 
 <br>
