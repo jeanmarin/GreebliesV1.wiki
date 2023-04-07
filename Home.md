@@ -17,11 +17,11 @@ This program simulates the behavior of a single cell organism.
 <br>
 * Browns are the primary consumers of the ecosystem. They eat greens and die of starvation. And are the primary food source for omnivores. 
 <br>
-<img src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/Yellow_Greebly.png" data-canonical-src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/Yellow_Greebly.png" width="100" height="100" />
+<img src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/YellowGreebly.png" data-canonical-src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/YellowGreebly.png" width="100" height="100" />
 <br>
 * Yellows are the secondary consumers of the ecosystem. They eat greens and browns and die of starvation. And are the primary food source for carnivores.
 <br>
-<img src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/Red_Greebly.png" data-canonical-src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/Red_Greebly.png" width="100" height="100" />
+<img src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/RED_Greebly.png" data-canonical-src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/RED_Greebly.png" width="100" height="100" />
 <br>
 * Reds are the tertiary consumers of the ecosystem. They eat yellows and die of starvation.
 
