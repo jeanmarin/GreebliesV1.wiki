@@ -1,0 +1,15 @@
+Welcome to the GreebliesV1 wiki!
+
+Single Cell Simulation - Greeblies Version 1.0
+
+This program simulates the behavior of a single cell organism. 
+* Greens photoplancton organisms are the primary producers of the ecosystem. They don't die of starvation, they have constant light, but they can be eaten by predators. 
+* Dark_Greens are the non-reproducing versions of Greens, when two Greens collide they make a new Green and mature to Dark_Green.
+* Both version of photoplancton greeblies can budd from light exposure. If they are not kept in check, the simulation will hit bio-critical mass. 
+* Browns are the primary consumers of the ecosystem. They eat greens and die of starvation. And are the primary food source for omnivores. 
+* Yellows are the secondary consumers of the ecosystem. They eat greens and browns and die of starvation. And are the primary food source for carnivores.
+* Reds are the tertiary consumers of the ecosystem. They eat yellows and die of starvation.
+
+The variables to adjust are the number of organisms, the speed of the organisms, and the light intensity, and starvation counter. The organisms are randomly placed on the screen and move randomly. The organisms are drawn on the screen and the number of organisms of each type is displayed. 
+
+-- BROKEN -- The organisms are stored in a database. not ready yet. the information is dumped but needs further refinement.
