@@ -9,12 +9,19 @@ This program simulates the behavior of a single cell organism.
 * Greens photoplancton organisms are the primary producers of the ecosystem. They don't die of starvation, they have constant light, but they can be eaten by predators. 
 <br>
 <img src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/Dark_Green_Greebly.png" data-canonical-src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/Dark_Green_Greebly.png" width="100" height="100" />
+<br>
 * Dark_Greens are the non-reproducing versions of Greens, when two Greens collide they make a new Green and mature to Dark_Green.
 * Both version of photoplancton greeblies can bud more of themselves from light exposure. If they are not kept in check, the simulation will hit bio-critical mass. 
 <br>
+<img src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/Brown_Greebly.png" data-canonical-src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/Brown_Greebly.png" width="100" height="100" />
+<br>
 * Browns are the primary consumers of the ecosystem. They eat greens and die of starvation. And are the primary food source for omnivores. 
 <br>
+<img src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/Yellow_Greebly.png" data-canonical-src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/Yellow_Greebly.png" width="100" height="100" />
+<br>
 * Yellows are the secondary consumers of the ecosystem. They eat greens and browns and die of starvation. And are the primary food source for carnivores.
+<br>
+<img src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/Red_Greebly.png" data-canonical-src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/Red_Greebly.png" width="100" height="100" />
 <br>
 * Reds are the tertiary consumers of the ecosystem. They eat yellows and die of starvation.
 
