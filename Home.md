@@ -6,13 +6,13 @@ This program simulates the behavior of a single cell organism.
 
 <img src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/Green_Greebly.png" data-canonical-src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/Green_Greebly.png" width="50" height="50" />
 <br>
-* Greens photoplancton organisms are the primary producers of the ecosystem. They don't die of starvation, they have constant light, but they can be eaten by predators. 
+* Greens phytoplankton organisms are the primary producers of the ecosystem. They don't die of starvation, they have constant light, but they can be eaten by predators. 
 <br>
 <img src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/Dark_Green_Greebly.png" data-canonical-src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/Dark_Green_Greebly.png" width="50" height="50" />
 <br>
 * Dark_Greens are the non-reproducing versions of Greens, when two Greens collide they make a new Green and mature to Dark_Green.
 <br>
-* Both version of photoplancton greeblies can bud more of themselves from light exposure. If they are not kept in check, the simulation will hit bio-critical mass. 
+* Both version of phytoplankton greeblies can bud more of themselves from light exposure. If they are not kept in check, the simulation will hit bio-critical mass. 
 <br>
 <img src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/Brown_Greebly.png" data-canonical-src="https://github.com/jeanmarin/GreebliesV1/blob/master/images/Brown_Greebly.png" width="50" height="50" />
 <br>
